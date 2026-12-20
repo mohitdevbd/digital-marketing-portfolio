@@ -4,6 +4,21 @@
 
 A Next.js portfolio connecting marketing services, campaign examples and a contact form in one responsive page.
 
+[**Live preview ↗**](https://mohitdevbd.github.io/mohitdevbd/digital-marketing-portfolio/) &nbsp; · &nbsp; [**Case study**](https://mohitdevbd.github.io/mohitdevbd/digital-marketing-portfolio/case/) &nbsp; · &nbsp; [All projects](https://mohitdevbd.github.io/mohitdevbd/)
+
+[![Digital Marketing Portfolio — desktop and mobile screenshots](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/digital-marketing-portfolio.jpg)](https://mohitdevbd.github.io/mohitdevbd/digital-marketing-portfolio/)
+
+## Case study · Connecting marketing services to campaign examples
+
+**The challenge**  
+A prospective client wants to see what a marketer offers and how that work might look before making contact.
+
+**Design decisions**  
+I placed service descriptions, campaign examples and a contact section on one page. The navigation lets readers jump directly to relevant work.
+
+**What you can verify**  
+Follow one service through the page to an example and the inquiry form on mobile. All performance figures and quotes are illustrative. No conversion rate is claimed.
+
 ## Follow the visitor journey
 
 1. Browse the service cards and choose a marketing specialty.
